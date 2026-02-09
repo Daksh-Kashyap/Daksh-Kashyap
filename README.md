@@ -1,6 +1,6 @@
 ## Hi I'm Daksh 👋
 # 💫 About Me:
-🧠​ computer application graduate from GLA University<br>🔭 I’m currently looking for fresh opportunities in software engineering and development <br>⚡ I try to write better code and grinding Leetcode problems sometimes<br>
+🧠​ computer application graduate from GLA University<br>🔭 I’m currently looking for any suitable fresh opportunities in software engineering and development <br>⚡ I try to write better code and grinding Leetcode problems sometimes<br>
 
 
 # 💻 Tech Stack:
